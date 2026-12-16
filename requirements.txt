@@ -1,0 +1,8 @@
+qiskit==2.6.3
+qiskit-aer==0.18.4
+numpy
+pandas
+streamlit==1.69.0
+plotly
+matplotlib
+pytest
